@@ -1,0 +1,208 @@
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.inicio {
+  width: 100%;
+  max-width: 850px;
+  padding: 60px 30px;
+  text-align: center;
+  border-radius: 24px;
+  background-color: #fffaf2;
+  box-shadow: 0 8px 25px #652d101f;
+}
+
+h1 {
+  font-size: clamp(30px, 5vw, 50px);
+  margin-bottom: 15px;
+}
+
+.inicio p {
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+.botones-inicio {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+button {
+  background-color: #652d10;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 28px;
+  font-size: 17px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #a65b2a;
+}
+.inventario {
+  width: 100%;
+  max-width: 1200px;
+  align-self: flex-start;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filtros input,
+.filtros select {
+  padding: 12px;
+  border: 1px solid #a65b2a;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: white;
+}
+
+.filtros input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.lista-libros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-libro {
+  background-color: #fffaf2;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #652d101a;
+  text-align: center;
+}
+
+.tarjeta-libro h2 {
+  font-size: 21px;
+}
+
+.detalles-libro {
+  text-align: left;
+  margin-top: 15px;
+}
+.portada-libro {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.portada-provisional {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #652d10;
+  color: white;
+  border-radius: 8px;
+  padding: 20px;
+}
+.carrito {
+  width: 100%;
+  max-width: 900px;
+  align-self: flex-start;
+}
+
+.producto-carrito {
+  background-color: #fffaf2;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px #652d101a;
+}
+
+.cantidad-carrito {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.boton-agregar {
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: #a65b2a;
+}
+
+.inventario > button + button {
+  margin-left: 10px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.contacto {
+  width: 100%;
+  max-width: 600px;
+  padding: 35px;
+  background-color: #fffaf2;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #652d101f;
+}
+
+.contacto h1 {
+  text-align: center;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contacto label {
+  font-weight: bold;
+}
+
+.contacto input,
+.contacto textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #a65b2a;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.contacto textarea {
+  resize: vertical;
+}
+
+.contacto form button {
+  margin-top: 15px;
+}
+
+.contacto > button {
+  margin-top: 20px;
+  width: 100%;
+}
+main:has(.inicio) {
+  background-image: linear-gradient(
+    rgba(48, 24, 10, 0.35),
+    rgba(48, 24, 10, 0.35)
+  ), url("/imagenes/fondo-libreria.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.inicio {
+  background-color: rgba(255, 250, 242, 0.94);
+  backdrop-filter: blur(4px);
+}
